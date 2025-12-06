@@ -1,0 +1,45 @@
+ 
+TotalCharges >> convert to float
+
+ 
+tenure >> check negative
+
+MonthlyCharges,SeniorCitizen,tenure >> drop nan
+
+gender,Partner,Dependents, MultipleLines, OnlineSecurity, OnlineBackup, OnlineBackup,DeviceProtection,TechSupport, StreamingTV,StreamingMovies,PaymentMethod, TotalCharges >>> fill nan
+
+---
+gender
+7
+['Male' 'Female' 'f' 'Man' nan 'FEMALE' 'm' 'male'] ---> suppose to be 'f' and 'm' so 'Female' , 'FEMALE' --> '
+
+
+
+
+
+
+f and 'Man', 'Male' --> 'm'
+
+---
+seniorcitizen
+5
+['0' '1' 'No' 'Yes' nan 'not senior']----> suppose to be '0' and '1' so 'No', 'not senior' --> '0' and 'Yes' --> '1'
+
+---
+
+multiplelines
+3
+['Yes' nan 'No' 'No phone service'] ---------> suppose to 'Yes' and 'No' so 'No phone service'--> 'No'
+---
+
+...
+churn
+7
+['Yes' 'No' 'Y' 'NO CHURN' 'Unknown' 'N' 'CHURNED']---------> suppose to 'Yes' and 'No' so  'NO CHURN' ,  'N' --> 'No' and 'Y' --> 'Yes'
+
+
+
+,
+
+
+ 
